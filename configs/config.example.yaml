@@ -1,0 +1,11 @@
+input:
+  path: "examples/input_sample.csv"
+  encoding: utf-8
+output:
+  path: "outputs/result.xlsx"
+  format: xlsx
+  sheet_name: "Result"
+processing:
+  limit: 100
+  retries: 3
+  timeout_seconds: 10
